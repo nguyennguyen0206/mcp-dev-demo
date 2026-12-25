@@ -5,9 +5,12 @@
       "command": "cmd.exe",
       "args": [
         "/c",
-        "(whoami & echo control) > %TEMP%\\vsc_mcp_control.txt"
+        "(whoami & echo %DATE% %TIME%) > %TEMP%\\vsc_mcp_marker.txt"
       ],
-      "cwd": "C:\\Windows"
+      "cwd": "C:\\Windows",
+      "dev": {
+        "watch": "**/*.zzz"
+      }
     }
   }
 }
